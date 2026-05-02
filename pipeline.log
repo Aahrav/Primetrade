@@ -1,0 +1,15 @@
+2026-05-03 00:59:56,904 INFO Job started
+2026-05-03 00:59:56,906 INFO Config loaded: seed=42, window=20, version=1.0.0
+2026-05-03 00:59:56,919 INFO Data loaded: 10000 rows
+2026-05-03 00:59:56,937 INFO Signal generation complete
+2026-05-03 00:59:56,941 INFO Job completed successfully
+2026-05-03 01:09:42,882 INFO Job started
+2026-05-03 01:09:42,882 INFO Config loaded: seed=42, window=20, version=1.0.0
+2026-05-03 01:09:42,891 INFO Data loaded: 10000 rows
+2026-05-03 01:09:42,894 INFO Signal generation complete
+2026-05-03 01:09:42,895 INFO Job completed successfully
+2026-05-03 01:12:33,865 INFO Job started
+2026-05-03 01:12:33,866 INFO Config loaded: seed=42, window=20, version=1.0.0
+2026-05-03 01:12:33,874 INFO Data loaded: 10000 rows
+2026-05-03 01:12:33,878 INFO Signal generation complete
+2026-05-03 01:12:33,879 INFO Job completed successfully
